@@ -1,0 +1,1 @@
+document.querySelectorAll('input[type=checkbox][id]').forEach(input=>{const key='radiogram-v26:'+input.id;try{const saved=localStorage.getItem(key);if(saved!==null)input.checked=saved==='true';input.addEventListener('change',()=>{try{localStorage.setItem(key,String(input.checked))}catch{}})}catch{}});
